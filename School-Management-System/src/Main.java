@@ -32,7 +32,7 @@ public class Main{
     static int studentCount = 0;
     static int subjectCount = 0;
 
-    public static void main(String[] args) {
+    static void main(String[] args) {
 
         boolean running = true;
 
